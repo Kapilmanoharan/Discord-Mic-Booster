@@ -1,4 +1,4 @@
-# MicBooster
+# Discord MicBooster
 
 Real-time microphone processing application for Discord.
 
