@@ -1,0 +1,28 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Debug symbols
+*.pdb
+
+# Logs/temp
+*.log
+*.tmp
+*.cache
+
+# Deployment packages
+micbooster/
+mic_booster.zip
+
+# VB-Cable files
+VBCABLE_Driver_Pack43/
+VBCABLE_Driver_Pack43.zip
+
+# Windows files
+Thumbs.db
+Desktop.ini
